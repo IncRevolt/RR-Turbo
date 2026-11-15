@@ -1,4 +1,4 @@
-# R-R-Turbo
+# RR-Turbo
 
 Debloated Windows 11 Pro with private, local AI — text, vision, and image generation that run entirely on your own graphics card.
 
